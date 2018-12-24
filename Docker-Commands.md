@@ -32,29 +32,29 @@
 `docker run -e var_name1="xxx" -e var_name2="35" -t my_image:2.0.0`
 
 ### Mount a host system folder
-docker run  -v D:/myHostFolder/apps:/dockerFolder/log -t my-image-2:0.0
+`docker run  -v D:/myHostFolder/apps:/dockerFolder/log -t my-image-2:0.0`
 
 ### Copy logs from docker container to host file system
-docker logs continerid >logs.log
+`docker logs continerid >logs.log`
 
 
 ### List out docker process id
-docker ps -aq
+`docker ps -aq`
 
 ### Stop all Processes
-docker stop $(docker ps -aq)
+`docker stop $(docker ps -aq)`
 
 ### Remove all processes
-docker rm $(docker ps -aq)	
+`docker rm $(docker ps -aq)`	
 
 ### Removing all images
-docker rmi $(docker images -q)
+`docker rmi $(docker images -q)`
 
 ### See the memory usage and cpu usage 
-docker stats
+`docker stats`
 
 ### Limit resouces on docker container
-docker run -d  --cpus="1.0"  --memory="100m"  -t my-image-2:0.0
+`docker run -d  --cpus="1.0"  --memory="100m"  -t my-image-2:0.0`
 
 ### To Send logs to log stash
-docker run --log-driver=syslog --log-opt syslog-address=tcp://<logstash-system-ip(use ip not localhost)>:5000 my-image:2.0.0
+`docker run --log-driver=syslog --log-opt syslog-address=tcp://<logstash-system-ip(use ip not localhost)>:5000 my-image:2.0.0`
