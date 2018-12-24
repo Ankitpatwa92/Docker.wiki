@@ -53,7 +53,7 @@ docker rmi $(docker images -q)
 ### See the memory usage and cpu usage 
 docker stats
 
-###Limit resouces on docker container
+### Limit resouces on docker container
 docker run -d  --cpus="1.0"  --memory="100m"  -t my-image-2:0.0
 
 ### To Send logs to log stash
