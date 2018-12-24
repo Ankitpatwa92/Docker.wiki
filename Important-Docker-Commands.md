@@ -1,6 +1,15 @@
 ###  Docker version command
 `docker --version`
 
+### Docker Login
+`docker login -u USER_NAME  DOCKER_REPO_URL -p PASSWORD`
+
+### Docker tag image
+`docker tag image_name:ver tag_name:ver`
+
+## Docker pull image
+`docker pull imageurl`
+
 ###  Build Docker image
 ` docker build -t my_image  .`
 
